@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Yorùbá Quick Reply</title><link rel="stylesheet" href="/style.css"></head>
+<body data-phase="inbox"><main>
+<header><span class="brand"><svg viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="1" y="2" width="10" height="10" rx="4"/><rect x="15" y="2" width="10" height="10" rx="4"/><path d="M11 6.5c1.2-1 2.8-1 4 0"/></svg>Heads Up</span><span class="category">Messaging &amp; News</span></header>
+
+<section class="hero">
+<p class="eyebrow">Prototype for Even Hub glasses</p>
+<h1><i lang="yo">Yorùbá</i> Quick Reply</h1>
+<ol class="steps"><li><b>01</b>Speak your reply.</li><li><b>02</b>Check the words.</li><li><b>03</b>Tap to send.</li></ol>
+</section>
+
+<section class="stage" aria-label="Glasses">
+<div class="settings">
+<span class="field"><label for="mode">Speech input</label><select id="mode"><option value="fixture">Scripted rehearsal</option><option value="live">Live glasses microphone</option></select></span>
+<span class="field"><label for="chat">Chat</label><select id="chat"><option value="local">Local test conversation</option><option value="telegram">Telegram bot</option></select></span>
+</div>
+<div class="device">
+<div class="device-meta" aria-hidden="true"><span>Glasses view</span><span>576 × 288</span></div>
+<div class="lens" aria-live="polite"><small id="title"></small><p id="body" lang="yo"></p><span id="hint"></span><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+</div>
+<div class="actions"><button id="primary"></button><button id="retry">Dictate again</button><button id="reset">Restart conversation</button></div>
+<p id="status" role="status"></p>
+</section>
+
+<div class="lower">
+<section class="chat"><div class="chat-head"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M21 3 3 10.5l7.2 2.8L13 21z"/><path d="M21 3 10.2 13.3"/></svg></span><div><h2 id="chat-title">Telegram test chat · Adé</h2><small>Conversation</small></div></div>
+<div class="thread"><p lang="yo" id="incoming"></p><p class="out" id="sent" lang="yo" hidden></p></div></section>
+<aside id="cue"><p class="cue-label">Rehearsal cue</p>
+<p class="script" lang="yo">Màá fi <span lang="en" title="English, code-switched">report</span> náà ránṣẹ́ <mark>lọ́la</mark>.</p>
+<p class="gloss">“I’ll send the report tomorrow.”</p>
+<ol class="takes"><li><b>Take 1</b><span lang="yo"><del>lónìí</del></span><em>today</em></li><li><b>Take 2</b><span lang="yo"><ins>lọ́la</ins></span><em>tomorrow</em></li></ol>
+<p class="cue-note">The first scripted draft says <i lang="yo">lónìí</i> (today). Dictate again to replace it before sending.</p></aside>
+</div>
+</main><script type="module" src="/main.js"></script></body></html>

@@ -1,0 +1,23 @@
+{
+  "name": "yoruba-quick-reply",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test flow.test.js && python3 -m unittest -q test_telegram_bridge",
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "vite build",
+    "sim": "evenhub-simulator http://127.0.0.1:5173",
+    "sim:live": "evenhub-simulator http://127.0.0.1:5173/?input=live",
+    "sim:telegram": "evenhub-simulator \"http://127.0.0.1:5173/?input=live&chat=telegram\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16",
+    "@evenrealities/evenhub-simulator": "^0.9.5",
+    "vite": "^8.4.0"
+  }
+}
